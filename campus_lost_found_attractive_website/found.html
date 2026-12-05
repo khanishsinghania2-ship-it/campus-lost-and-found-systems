@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report a Found Item | CampusConnect</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="logo" href="index.html"><span class="logo-icon">✦</span> Campus<span>Connect</span></a>
+            <nav><a href="index.html">Home</a><a href="index.html#recent">Browse Items</a><a href="lost.html">Report Lost</a><a class="active" href="found.html">Report Found</a></nav>
+        </div>
+    </header>
+    <main class="form-page">
+        <div class="container form-layout">
+            <div class="form-intro found-intro">
+                <p class="eyebrow">FOUND SOMETHING?</p>
+                <h1>Help it find<br><span>its owner.</span></h1>
+                <p>Thank you for looking out for others. Add the details of the item so its owner can identify it.</p>
+                <div class="form-tip"><span>♡</span><p><strong>Quick tip</strong><br>Keep a few unique details private so the real owner can confirm the item belongs to them.</p></div>
+                <a class="back-home" href="index.html">← Back to homepage</a>
+            </div>
+            <form id="foundForm" class="report-form">
+                <div class="form-title"><span class="form-tag found-tag">FOUND ITEM REPORT</span><h2>Item details</h2><p>Fields marked with * are required.</p></div>
+                <label for="itemName">What did you find? *</label>
+                <input type="text" id="itemName" name="itemName" placeholder="e.g. Blue notebook" required>
+
+                <div class="two-fields">
+                    <div><label for="category">Category *</label>
+                        <select id="category" name="category" required>
+                            <option value="">Choose category</option><option>Books & Notes</option><option>Electronics</option><option>Accessories</option><option>Clothing</option><option>Other</option>
+                        </select></div>
+                    <div><label for="date">Date found *</label><input type="date" id="date" name="date" required></div>
+                </div>
+
+                <label for="place">Where did you find it? *</label>
+                <input type="text" id="place" name="place" placeholder="e.g. Canteen, Block A" required>
+
+                <label for="description">Description *</label>
+                <textarea id="description" name="description" rows="4" placeholder="Describe the item without sharing private information..." required></textarea>
+
+                <label for="photo">Add an image (optional)</label>
+                <input type="file" id="photo" name="photo" accept="image/*">
+                <div id="imagePreview" class="image-preview"></div>
+
+                <label for="contact">Contact detail (optional)</label>
+                <input type="text" id="contact" name="contact" placeholder="College email or another safe contact">
+
+                <button class="btn btn-primary submit-btn" type="submit">Submit found report <span>→</span></button>
+            </form>
+        </div>
+    </main>
+    <footer><div class="container footer-inner"><p>© 2026 CampusConnect · Lost & Found</p><p>Made for a more helpful campus.</p></div></footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
